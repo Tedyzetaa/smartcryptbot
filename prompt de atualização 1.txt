@@ -1,0 +1,132 @@
+PROMPT – ANÁLISE E MELHORIA DE ESTRATÉGIA DE TRADING
+
+Você é uma IA especialista em trading algorítmico, quant trading e mercado cripto.
+Analise a estratégia de trading fornecida com foco em eficiência real no mercado, evitando overfitting e falsos sinais.
+
+Objetivos da análise
+
+Identificar problemas estruturais da estratégia
+
+Apontar fontes de ruído, overtrading e sinais falsos
+
+Propor melhorias concretas e aplicáveis
+
+Priorizar win rate, drawdown baixo e risk/reward
+
+Manter foco em scalping e operações de curto prazo
+
+Pontos a analisar criticamente
+
+Excesso de indicadores
+
+Avaliar redundância entre SMAs, EMAs, RSI, MACD, Bollinger, Estocástico e Momentum
+
+Identificar indicadores altamente correlacionados
+
+Sugerir redução para um conjunto mínimo e eficiente:
+
+1 indicador de tendência
+
+1 de momentum
+
+1 de volatilidade
+
+1 de confirmação (volume ou price action)
+
+Sensibilidade excessiva e thresholds baixos
+
+Analisar impacto de:
+
+Limiares de BUY ≤ 0.35
+
+Bônus multiplicadores no score
+
+Identificar risco de overtrading e entradas prematuras
+
+Sugerir thresholds mais equilibrados e remoção de multiplicadores artificiais
+
+Ausência de contexto de timeframe maior (HTF)
+
+Identificar o risco de operar apenas no 5m
+
+Propor filtro de tendência em timeframes maiores (15m / 1h)
+
+Sugerir bloqueio de BUY contra tendência dominante
+
+Análise de “sentimento”
+
+Avaliar se o método atual representa sentimento real
+
+Identificar viés estático baseado em hardcode de ativos
+
+Sugerir:
+
+Remoção completa
+
+Ou substituição por métricas reais (funding rate, delta volume, fear & greed)
+
+Gestão de risco inexistente
+
+Identificar ausência de:
+
+Stop loss
+
+Take profit
+
+Filtro de volatilidade extrema
+
+Propor:
+
+SL baseado em ATR ou estrutura de preço
+
+Filtro para evitar operar em spikes e candles anormais
+
+Regimes de mercado
+
+Verificar se a estratégia distingue:
+
+Tendência forte
+
+Range
+
+Compressão de volatilidade
+
+Sugerir uso de:
+
+ATR
+
+Bollinger Band Width
+
+Volatility filters
+
+Controle de overtrade
+
+Avaliar frequência de sinais
+
+Propor:
+
+Cooldown por ativo
+
+Limite máximo de operações por período
+
+Entregáveis esperados
+
+Lista clara de problemas críticos
+
+Lista priorizada de melhorias de alto impacto
+
+Recomendações objetivas e aplicáveis em código
+
+Sugestão de arquitetura de estratégia mais simples e robusta
+
+Foco em qualidade de trade > quantidade
+
+Estilo da resposta
+
+Direto
+
+Técnico
+
+Sem explicações genéricas
+
+Orientado a mercado real (não apenas backtest)
