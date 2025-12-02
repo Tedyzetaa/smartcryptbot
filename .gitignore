@@ -1,0 +1,165 @@
+# .gitignore para Smart Crypto Bot
+
+# 🔐 SECRETS - NUNCA COMMITAR!
+.env
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+secrets/
+keys/
+*.key
+*.pem
+*.p12
+*.crt
+config_secret.py
+
+# 📊 DADOS DO BOT
+database/
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+trade_history.json
+portfolio_data.json
+cache/
+
+# 🐍 PYTHON
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 🧪 TESTES E COBERTURA
+.coverage
+.tox/
+.nox/
+.hypothesis/
+.pytest_cache/
+*.cover
+htmlcov/
+.pytest_cache/
+
+# 📦 DEPENDÊNCIAS
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+virtualenv/
+.venv
+pip-wheel-metadata/
+
+# 🔧 IDE E EDITORES
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+.project
+.settings/
+*.sublime-*
+*.code-workspace
+
+# 📈 MATPLOTLIB E GRÁFICOS
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
+plots/
+charts/
+
+# 🐳 DOCKER
+docker-compose.yml
+Dockerfile
+.dockerignore
+*.dockerfile
+docker/
+
+# ☁️ CLOUD
+.gcloudignore
+.gitignore
+.secret
+.cloud*
+.gcp*
+.aws*
+
+# 🖥️ SISTEMA OPERACIONAL
+*.exe
+*.msi
+*.dmg
+*.app
+*.pkg
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# 📝 TEMPORÁRIOS
+tmp/
+temp/
+*.tmp
+*.temp
+.temp/
+.tmp/
+
+# 📊 BACKUPS
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+
+# 🧪 DESENVOLVIMENTO
+test.py
+debug.py
+scratch.py
+experimental/
+sandbox/
+playground/
+
+# 🎯 PROJETO ESPECÍFICO
+# Remova qualquer arquivo de configuração local
+config_local.py
+settings_local.py
+*.local.yaml
+*.local.yml
+*.local.json
+
+# 📈 DADOS DE MERCADO (podem ser grandes)
+market_data/
+klines/
+historical/
+datasets/
+
+# 🔑 BINANCE/EXCHANGE SPECIFIC
+client_secret.json
+credentials.json
+binance_secrets.json
+exchange_config.json
